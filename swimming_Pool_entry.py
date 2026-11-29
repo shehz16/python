@@ -20,13 +20,13 @@ if avg_marks not in valid_Range:
     print("Average marks are not within the valid range.")
 if avg_marks in range(90, 101):
     print("Average Range are within the valid range.")
-    print("Grade: A")
+    print("amazing swimmer")
 elif avg_marks in range(80, 90):
     print("Average Range are within the valid range.")
-    print("Grade: B")
+    print("Good swimmer")
 elif avg_marks in range(70, 80):
     print("Average Range are within the valid range.")
-    print("Grade: C") 
+    print("Average swimmer")
 else:
     print("Average marks are not within the valid range.")
-    print("Grade: D")
+    print("Poor swimmer")
